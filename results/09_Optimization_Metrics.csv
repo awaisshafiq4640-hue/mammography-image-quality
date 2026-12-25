@@ -1,0 +1,4 @@
+Lesion diameter (mm),Mean lesion contrast,Minimum photons: AUC,Minimum photons: CNR,Minimum photons: Noise,Minimum photons: All targets
+2,0.027277278683807103,1469,107520,8000,107520
+4,0.054911391605173415,94,26532,8000,26532
+6,0.0824912716582225,19,11757,8000,11757
